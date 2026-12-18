@@ -23,8 +23,6 @@ jobs:
           for dir in . \
             packages/pos_universal_printer \
             packages/pos_universal_printer/example \
-            packages/pos_universal_printer_android \
-            packages/pos_universal_printer_ios \
             example; do
             (cd "$dir" && flutter pub get)
           done

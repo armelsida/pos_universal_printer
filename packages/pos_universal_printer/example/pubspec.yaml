@@ -18,9 +18,5 @@ dev_dependencies:
 dependency_overrides:
   pos_universal_printer:
     path: ..
-  pos_universal_printer_android:
-    path: ../../pos_universal_printer_android
-  pos_universal_printer_ios:
-    path: ../../pos_universal_printer_ios
 flutter:
   uses-material-design: true

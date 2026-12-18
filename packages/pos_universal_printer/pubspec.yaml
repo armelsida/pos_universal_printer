@@ -13,11 +13,6 @@ dependencies:
   meta: ^1.10.0
   collection: ^1.17.0
   async: ^2.11.0
-  # Federated platform implementations (hosted install path)
-  pos_universal_printer_android:
-    path: ../pos_universal_printer_android
-  pos_universal_printer_ios:
-    path: ../pos_universal_printer_ios
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -28,6 +23,7 @@ flutter:
   plugin:
     platforms:
       android:
-        default_package: pos_universal_printer_android
+        package: dev.posuniversal.printer
+        pluginClass: PosUniversalPrinterPlugin
       ios:
-        default_package: pos_universal_printer_ios
+        pluginClass: PosUniversalPrinterIosPlugin
