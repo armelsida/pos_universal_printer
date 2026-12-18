@@ -11,7 +11,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  pos_universal_printer: ^0.2.10
+  pos_universal_printer:
+    path: ../pos_universal_printer
 
 flutter:
   plugin:

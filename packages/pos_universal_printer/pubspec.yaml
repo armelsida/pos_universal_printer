@@ -14,8 +14,10 @@ dependencies:
   collection: ^1.17.0
   async: ^2.11.0
   # Federated platform implementations (hosted install path)
-  pos_universal_printer_android: ^0.1.1
-  pos_universal_printer_ios: ^0.1.0
+  pos_universal_printer_android:
+    path: ../pos_universal_printer_android
+  pos_universal_printer_ios:
+    path: ../pos_universal_printer_ios
 dev_dependencies:
   flutter_test:
     sdk: flutter
